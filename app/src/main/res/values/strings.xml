@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FormKartkowka</string>
+    <string-array name="przedmioty">
+        <item>spr</item>
+        <item>kart</item>
+        <item>inne</item>
+    </string-array>
+</resources>
